@@ -1,0 +1,33 @@
+[COMPILE] src/main.c
+[COMPILE] src/ClockConfig.c
+[COMPILE] src/stm32f1xx_it.c
+[COMPILE] src/syscalls.c
+[COMPILE] src/system_stm32f1xx.c
+[COMPILE] HAL: stm32f1xx_hal.c
+[COMPILE] HAL: stm32f1xx_hal_cortex.c
+[COMPILE] HAL: stm32f1xx_hal_rcc.c
+[COMPILE] HAL: stm32f1xx_hal_rcc_ex.c
+[COMPILE] HAL: stm32f1xx_hal_gpio.c
+[COMPILE] HAL: stm32f1xx_hal_gpio_ex.c
+[COMPILE] HAL: stm32f1xx_hal_dma.c
+[COMPILE] HAL: stm32f1xx_hal_uart.c
+[COMPILE] HAL: stm32f1xx_hal_pwr.c
+[COMPILE] HAL: stm32f1xx_hal_flash.c
+[COMPILE] HAL: stm32f1xx_hal_flash_ex.c
+[COMPILE] FreeRTOS: croutine.c
+[COMPILE] FreeRTOS: event_groups.c
+[COMPILE] FreeRTOS: list.c
+[COMPILE] FreeRTOS: queue.c
+[COMPILE] FreeRTOS: tasks.c
+[COMPILE] FreeRTOS: timers.c
+[COMPILE] FreeRTOS: cmsis_os.c
+[COMPILE] FreeRTOS: port.c
+[COMPILE] FreeRTOS: heap_4.c
+[ASSEMBLE] startup_stm32f103xb.s
+[LINK] FreeRTOSTest.elf
+C:/arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: warning: Debug/FreeRTOSTest.elf has a LOAD segment with RWX permissions
+[BIN] Generating .bin
+[SIZE]
+   text	   data	    bss	    dec	    hex	filename
+  36440	     24	  17392	  53856	   d260	Debug/FreeRTOSTest.elf
+BUILD_SUCCESS

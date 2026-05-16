@@ -1,0 +1,41 @@
+!SESSION 2026-05-08 13:22:48.852 -----------------------------------------------
+eclipse.buildId=Version 2.1.1
+java.version=21.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-05-08 13:23:12.988
+!MESSAGE Log4j2 initialized with config file D:\arkios\tool_bundle\stm_rtos\Nucleo-F103RB-Minimal-FreeRTOS\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-05-08 13:23:15.744
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-05-08 13:23:17.410
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM6
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-05-08 13:23:17.410
+!MESSAGE port: COM6
+!SESSION 2026-05-08 13:26:47.478 -----------------------------------------------
+eclipse.buildId=Version 2.1.1
+java.version=21.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  D:\arkios\tool_bundle\stm_rtos\Nucleo-F103RB-Minimal-FreeRTOS\.project
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 D:\arkios\tool_bundle\stm_rtos\Nucleo-F103RB-Minimal-FreeRTOS\.project
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-05-08 13:26:56.172
+!MESSAGE Log4j2 initialized with config file D:\arkios\tool_bundle\stm_rtos\Nucleo-F103RB-Minimal-FreeRTOS\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-05-08 13:26:58.675
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-05-08 13:27:02.938
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM6
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-05-08 13:27:02.939
+!MESSAGE port: COM6
